@@ -54,7 +54,7 @@ export default function Home() {
         </h1>
 
         <span className="text-xs tracking-[0.25em] text-gray-400 uppercase">
-          Coming Soon
+          Coming Soon 
         </span>
       </header>
 
@@ -140,7 +140,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-gray-800 px-6 md:px-16 py-7 flex flex-col md:flex-row justify-between items-center gap-3 text-sm text-gray-500">
-        <p>© {new Date().getFullYear()} Arostore. All rights reserved.</p>
+        <p>© 2026 Arostore. All rights reserved.</p>
         <p>Designed for a better shopping experience.</p>
       </footer>
     </main>
